@@ -1,0 +1,31 @@
+id_ciudad,ciudad,estado,cve_ent,cve_mun,latitud,longitud
+CDMX,Ciudad de México,Ciudad de México,9,15,19.4326,-99.1332
+TOL,Toluca,Estado de México,15,106,19.2826,-99.6557
+GDL,Guadalajara,Jalisco,14,39,20.6767,-103.3475
+MTY,Monterrey,Nuevo León,19,39,25.6866,-100.3161
+PUE,Puebla,Puebla,21,114,19.0414,-98.2063
+QRO,Querétaro,Querétaro,22,14,20.5888,-100.3899
+LEO,León,Guanajuato,11,20,21.1250,-101.6860
+TIJ,Tijuana,Baja California,2,4,32.5149,-117.0382
+MXL,Mexicali,Baja California,2,2,32.6245,-115.4523
+JUA,Ciudad Juárez,Chihuahua,8,37,31.6904,-106.4245
+CHI,Chihuahua,Chihuahua,8,19,28.6353,-106.0889
+HMO,Hermosillo,Sonora,26,30,29.0729,-110.9559
+CUL,Culiacán,Sinaloa,25,6,24.8091,-107.3940
+TRC,Torreón,Coahuila,5,35,25.5428,-103.4068
+SAL,Saltillo,Coahuila,5,30,25.4267,-100.9954
+SLP,San Luis Potosí,San Luis Potosí,24,28,22.1565,-100.9855
+AGS,Aguascalientes,Aguascalientes,1,1,21.8853,-102.2916
+MOR,Morelia,Michoacán,16,53,19.7060,-101.1950
+MID,Mérida,Yucatán,31,50,20.9674,-89.5926
+CUN,Cancún,Quintana Roo,23,5,21.1619,-86.8515
+VER,Veracruz,Veracruz,30,193,19.1738,-96.1342
+XAL,Xalapa,Veracruz,30,87,19.5438,-96.9102
+VSA,Villahermosa,Tabasco,27,4,17.9892,-92.9475
+TGZ,Tuxtla Gutiérrez,Chiapas,7,101,16.7516,-93.1161
+OAX,Oaxaca,Oaxaca,20,67,17.0732,-96.7266
+ACA,Acapulco,Guerrero,12,1,16.8531,-99.8237
+CUE,Cuernavaca,Morelos,17,7,18.9242,-99.2216
+PAC,Pachuca,Hidalgo,13,48,20.1011,-98.7591
+DGO,Durango,Durango,10,5,24.0277,-104.6532
+TAM,Tampico,Tamaulipas,28,38,22.2331,-97.8611

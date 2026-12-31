@@ -1,0 +1,121 @@
+fecha_consulta,fecha_pronosticada,dias_anticipacion,id_ciudad,ciudad,estado,temp_max_c,temp_min_c,prob_lluvia_pct,lluvia_mm,cielo
+2026-12-31,2026-12-31,0,ACA,Acapulco,Guerrero,29.9,20.7,0,0.1,Cielo nublado
+2026-12-31,2027-01-01,1,ACA,Acapulco,Guerrero,29.8,20.8,0,0.0,Poco nuboso
+2026-12-31,2027-01-02,2,ACA,Acapulco,Guerrero,29.6,20.7,0,0.1,Cielo nublado
+2026-12-31,2027-01-03,3,ACA,Acapulco,Guerrero,28.8,19.8,0,0.0,Cielo nublado
+2026-12-31,2026-12-31,0,AGS,Aguascalientes,Aguascalientes,23.0,6.9,0,0.0,Despejado
+2026-12-31,2027-01-01,1,AGS,Aguascalientes,Aguascalientes,24.5,7.6,0,0.0,Poco nuboso
+2026-12-31,2027-01-02,2,AGS,Aguascalientes,Aguascalientes,23.4,7.2,0,0.0,Poco nuboso
+2026-12-31,2027-01-03,3,AGS,Aguascalientes,Aguascalientes,23.1,6.1,0,0.0,Despejado
+2026-12-31,2026-12-31,0,CDMX,Ciudad de México,Ciudad de México,21.0,8.1,0,0.0,Poco nuboso
+2026-12-31,2027-01-01,1,CDMX,Ciudad de México,Ciudad de México,22.5,9.1,0,0.0,Despejado
+2026-12-31,2027-01-02,2,CDMX,Ciudad de México,Ciudad de México,22.8,9.1,0,0.0,Medio nublado
+2026-12-31,2027-01-03,3,CDMX,Ciudad de México,Ciudad de México,22.9,8.7,0,0.0,Despejado
+2026-12-31,2026-12-31,0,CHI,Chihuahua,Chihuahua,24.8,7.0,0,0.0,Despejado
+2026-12-31,2027-01-01,1,CHI,Chihuahua,Chihuahua,24.4,7.0,0,0.0,Despejado
+2026-12-31,2027-01-02,2,CHI,Chihuahua,Chihuahua,21.8,6.7,0,0.0,Despejado
+2026-12-31,2027-01-03,3,CHI,Chihuahua,Chihuahua,19.6,4.1,0,0.0,Despejado
+2026-12-31,2026-12-31,0,CUE,Cuernavaca,Morelos,23.8,9.3,0,0.0,Poco nuboso
+2026-12-31,2027-01-01,1,CUE,Cuernavaca,Morelos,24.2,9.5,0,0.0,Despejado
+2026-12-31,2027-01-02,2,CUE,Cuernavaca,Morelos,23.8,9.1,0,0.0,Medio nublado
+2026-12-31,2027-01-03,3,CUE,Cuernavaca,Morelos,22.5,8.5,0,0.0,Poco nuboso
+2026-12-31,2026-12-31,0,CUL,Culiacán,Sinaloa,33.4,12.3,0,0.0,Despejado
+2026-12-31,2027-01-01,1,CUL,Culiacán,Sinaloa,32.5,12.7,0,0.0,Despejado
+2026-12-31,2027-01-02,2,CUL,Culiacán,Sinaloa,28.8,13.7,0,1.4,Despejado
+2026-12-31,2027-01-03,3,CUL,Culiacán,Sinaloa,30.0,12.2,0,0.0,Despejado
+2026-12-31,2026-12-31,0,CUN,Cancún,Quintana Roo,25.0,17.9,0,0.0,Poco nuboso
+2026-12-31,2027-01-01,1,CUN,Cancún,Quintana Roo,26.2,18.2,0,1.7,Medio nublado
+2026-12-31,2027-01-02,2,CUN,Cancún,Quintana Roo,26.3,19.9,0,2.3,Poco nuboso
+2026-12-31,2027-01-03,3,CUN,Cancún,Quintana Roo,26.8,20.6,0,0.5,Medio nublado
+2026-12-31,2026-12-31,0,DGO,Durango,Durango,24.1,4.9,0,0.0,Despejado
+2026-12-31,2027-01-01,1,DGO,Durango,Durango,24.1,6.7,0,0.0,Poco nuboso
+2026-12-31,2027-01-02,2,DGO,Durango,Durango,21.9,2.9,0,0.0,Despejado
+2026-12-31,2027-01-03,3,DGO,Durango,Durango,21.7,2.5,0,0.0,Despejado
+2026-12-31,2026-12-31,0,GDL,Guadalajara,Jalisco,27.8,8.4,0,0.0,Despejado
+2026-12-31,2027-01-01,1,GDL,Guadalajara,Jalisco,28.1,9.2,0,0.0,Poco nuboso
+2026-12-31,2027-01-02,2,GDL,Guadalajara,Jalisco,26.5,8.1,0,0.0,Poco nuboso
+2026-12-31,2027-01-03,3,GDL,Guadalajara,Jalisco,26.7,7.3,0,0.0,Despejado
+2026-12-31,2026-12-31,0,HMO,Hermosillo,Sonora,25.2,11.3,0,0.0,Despejado
+2026-12-31,2027-01-01,1,HMO,Hermosillo,Sonora,26.6,12.0,0,6.1,Despejado
+2026-12-31,2027-01-02,2,HMO,Hermosillo,Sonora,20.9,10.8,90,9.3,Poco nuboso
+2026-12-31,2027-01-03,3,HMO,Hermosillo,Sonora,20.7,10.4,90,0.1,Despejado
+2026-12-31,2026-12-31,0,JUA,Ciudad Juárez,Chihuahua,18.3,7.1,0,0.0,Medio nublado
+2026-12-31,2027-01-01,1,JUA,Ciudad Juárez,Chihuahua,19.8,8.0,0,0.0,Despejado
+2026-12-31,2027-01-02,2,JUA,Ciudad Juárez,Chihuahua,19.1,4.2,0,0.6,Poco nuboso
+2026-12-31,2027-01-03,3,JUA,Ciudad Juárez,Chihuahua,12.6,3.2,0,0.0,Poco nuboso
+2026-12-31,2026-12-31,0,LEO,León,Guanajuato,23.7,6.9,0,0.0,Despejado
+2026-12-31,2027-01-01,1,LEO,León,Guanajuato,24.4,8.1,0,0.0,Poco nuboso
+2026-12-31,2027-01-02,2,LEO,León,Guanajuato,23.8,7.8,0,0.0,Poco nuboso
+2026-12-31,2027-01-03,3,LEO,León,Guanajuato,24.5,6.8,0,0.0,Despejado
+2026-12-31,2026-12-31,0,MID,Mérida,Yucatán,29.7,12.7,0,0.0,Poco nuboso
+2026-12-31,2027-01-01,1,MID,Mérida,Yucatán,29.4,12.5,0,0.0,Despejado
+2026-12-31,2027-01-02,2,MID,Mérida,Yucatán,31.3,13.3,0,0.0,Despejado
+2026-12-31,2027-01-03,3,MID,Mérida,Yucatán,32.9,14.0,0,0.0,Despejado
+2026-12-31,2026-12-31,0,MOR,Morelia,Michoacán,23.9,5.4,0,0.0,Poco nuboso
+2026-12-31,2027-01-01,1,MOR,Morelia,Michoacán,24.3,6.5,0,0.0,Poco nuboso
+2026-12-31,2027-01-02,2,MOR,Morelia,Michoacán,22.6,5.9,0,0.0,Cielo nublado
+2026-12-31,2027-01-03,3,MOR,Morelia,Michoacán,23.2,5.2,0,0.0,Despejado
+2026-12-31,2026-12-31,0,MTY,Monterrey,Nuevo León,23.5,9.0,0,0.0,Despejado
+2026-12-31,2027-01-01,1,MTY,Monterrey,Nuevo León,24.8,11.1,0,0.0,Despejado
+2026-12-31,2027-01-02,2,MTY,Monterrey,Nuevo León,25.4,12.5,0,0.0,Poco nuboso
+2026-12-31,2027-01-03,3,MTY,Monterrey,Nuevo León,25.4,11.6,0,0.0,Despejado
+2026-12-31,2026-12-31,0,MXL,Mexicali,Baja California,23.6,11.2,0,0.0,Medio nublado
+2026-12-31,2027-01-01,1,MXL,Mexicali,Baja California,24.5,11.0,90,33.8,Medio nublado
+2026-12-31,2027-01-02,2,MXL,Mexicali,Baja California,20.9,10.2,90,2.5,Despejado
+2026-12-31,2027-01-03,3,MXL,Mexicali,Baja California,20.6,9.7,0,0.0,Poco nuboso
+2026-12-31,2026-12-31,0,OAX,Oaxaca,Oaxaca,23.6,5.0,0,0.0,Poco nuboso
+2026-12-31,2027-01-01,1,OAX,Oaxaca,Oaxaca,24.3,4.4,0,0.0,Despejado
+2026-12-31,2027-01-02,2,OAX,Oaxaca,Oaxaca,24.7,5.8,0,0.0,Medio nublado
+2026-12-31,2027-01-03,3,OAX,Oaxaca,Oaxaca,24.4,7.2,0,0.0,Cielo nublado
+2026-12-31,2026-12-31,0,PAC,Pachuca,Hidalgo,20.6,5.0,0,0.0,Despejado
+2026-12-31,2027-01-01,1,PAC,Pachuca,Hidalgo,22.5,6.2,0,0.0,Despejado
+2026-12-31,2027-01-02,2,PAC,Pachuca,Hidalgo,22.6,7.7,0,0.0,Medio nublado
+2026-12-31,2027-01-03,3,PAC,Pachuca,Hidalgo,22.3,7.3,0,0.0,Despejado
+2026-12-31,2026-12-31,0,PUE,Puebla,Puebla,22.5,7.6,0,0.0,Poco nuboso
+2026-12-31,2027-01-01,1,PUE,Puebla,Puebla,23.2,7.7,0,0.0,Despejado
+2026-12-31,2027-01-02,2,PUE,Puebla,Puebla,22.2,7.5,0,0.0,Medio nublado
+2026-12-31,2027-01-03,3,PUE,Puebla,Puebla,20.7,7.7,0,0.0,Poco nuboso
+2026-12-31,2026-12-31,0,QRO,Querétaro,Querétaro,23.5,6.7,0,0.0,Despejado
+2026-12-31,2027-01-01,1,QRO,Querétaro,Querétaro,24.9,7.8,0,0.0,Despejado
+2026-12-31,2027-01-02,2,QRO,Querétaro,Querétaro,24.0,7.9,0,0.0,Medio nublado
+2026-12-31,2027-01-03,3,QRO,Querétaro,Querétaro,24.2,7.1,0,0.0,Despejado
+2026-12-31,2026-12-31,0,SAL,Saltillo,Coahuila,22.8,7.5,0,0.0,Despejado
+2026-12-31,2027-01-01,1,SAL,Saltillo,Coahuila,24.1,9.4,0,0.0,Despejado
+2026-12-31,2027-01-02,2,SAL,Saltillo,Coahuila,24.5,10.1,0,0.0,Despejado
+2026-12-31,2027-01-03,3,SAL,Saltillo,Coahuila,20.9,7.1,0,0.0,Despejado
+2026-12-31,2026-12-31,0,SLP,San Luis Potosí,San Luis Potosí,21.8,5.3,0,0.0,Despejado
+2026-12-31,2027-01-01,1,SLP,San Luis Potosí,San Luis Potosí,23.7,7.1,0,0.0,Despejado
+2026-12-31,2027-01-02,2,SLP,San Luis Potosí,San Luis Potosí,23.7,9.2,0,0.0,Poco nuboso
+2026-12-31,2027-01-03,3,SLP,San Luis Potosí,San Luis Potosí,23.4,8.6,0,0.0,Despejado
+2026-12-31,2026-12-31,0,TAM,Tampico,Tamaulipas,26.1,15.3,0,1.0,Poco nuboso
+2026-12-31,2027-01-01,1,TAM,Tampico,Tamaulipas,26.1,19.1,0,1.3,Medio nublado
+2026-12-31,2027-01-02,2,TAM,Tampico,Tamaulipas,26.1,18.7,0,2.0,Medio nublado
+2026-12-31,2027-01-03,3,TAM,Tampico,Tamaulipas,26.7,18.4,0,0.7,Despejado
+2026-12-31,2026-12-31,0,TGZ,Tuxtla Gutiérrez,Chiapas,27.0,12.7,0,0.2,Medio nublado
+2026-12-31,2027-01-01,1,TGZ,Tuxtla Gutiérrez,Chiapas,27.1,12.6,0,0.1,Poco nuboso
+2026-12-31,2027-01-02,2,TGZ,Tuxtla Gutiérrez,Chiapas,29.3,11.8,0,0.1,Cielo nublado
+2026-12-31,2027-01-03,3,TGZ,Tuxtla Gutiérrez,Chiapas,30.2,12.2,0,0.0,Medio nublado
+2026-12-31,2026-12-31,0,TIJ,Tijuana,Baja California,19.8,13.0,0,2.8,Medio nublado
+2026-12-31,2027-01-01,1,TIJ,Tijuana,Baja California,19.4,10.6,90,49.3,Cielo nublado
+2026-12-31,2027-01-02,2,TIJ,Tijuana,Baja California,16.8,11.6,90,8.4,Cielo nublado
+2026-12-31,2027-01-03,3,TIJ,Tijuana,Baja California,16.3,11.9,0,4.4,Cielo nublado
+2026-12-31,2026-12-31,0,TOL,Toluca,Estado de México,19.2,1.9,0,0.0,Poco nuboso
+2026-12-31,2027-01-01,1,TOL,Toluca,Estado de México,20.3,2.7,0,0.0,Despejado
+2026-12-31,2027-01-02,2,TOL,Toluca,Estado de México,18.6,2.5,0,0.0,Medio nublado
+2026-12-31,2027-01-03,3,TOL,Toluca,Estado de México,18.9,2.2,0,0.0,Despejado
+2026-12-31,2026-12-31,0,TRC,Torreón,Coahuila,28.0,7.5,0,0.0,Despejado
+2026-12-31,2027-01-01,1,TRC,Torreón,Coahuila,28.9,9.3,0,0.0,Poco nuboso
+2026-12-31,2027-01-02,2,TRC,Torreón,Coahuila,30.4,8.3,0,0.0,Despejado
+2026-12-31,2027-01-03,3,TRC,Torreón,Coahuila,23.6,7.7,0,0.0,Despejado
+2026-12-31,2026-12-31,0,VER,Veracruz,Veracruz,26.5,19.0,0,2.2,Medio nublado
+2026-12-31,2027-01-01,1,VER,Veracruz,Veracruz,27.1,18.1,0,0.2,Despejado
+2026-12-31,2027-01-02,2,VER,Veracruz,Veracruz,26.5,17.4,0,0.2,Poco nuboso
+2026-12-31,2027-01-03,3,VER,Veracruz,Veracruz,26.8,17.3,0,0.0,Poco nuboso
+2026-12-31,2026-12-31,0,VSA,Villahermosa,Tabasco,27.5,15.5,0,0.4,Medio nublado
+2026-12-31,2027-01-01,1,VSA,Villahermosa,Tabasco,27.8,15.1,0,0.4,Despejado
+2026-12-31,2027-01-02,2,VSA,Villahermosa,Tabasco,27.1,14.7,0,0.1,Medio nublado
+2026-12-31,2027-01-03,3,VSA,Villahermosa,Tabasco,28.2,14.4,0,0.0,Cielo nublado
+2026-12-31,2026-12-31,0,XAL,Xalapa,Veracruz,21.0,8.7,0,0.3,Medio nublado
+2026-12-31,2027-01-01,1,XAL,Xalapa,Veracruz,21.3,8.1,0,0.0,Despejado
+2026-12-31,2027-01-02,2,XAL,Xalapa,Veracruz,22.1,8.2,0,0.0,Medio nublado
+2026-12-31,2027-01-03,3,XAL,Xalapa,Veracruz,25.0,9.6,0,0.0,Despejado

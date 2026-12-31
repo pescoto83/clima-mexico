@@ -11,6 +11,8 @@ Temperatura y lluvia diarias de 30 ciudades de México, con actualización autom
 ## Notas
 - El clima ocurrido llega con unos días de retraso y NASA corrige valores recientes; cada día se vuelven a bajar los últimos 200 días.
 - Los datos de NASA son promedios de zonas de unos 55 km: sirven para comparar ciudades, no colonias.
+- **CDMX y Toluca traen exactamente el mismo clima ocurrido**, porque caen en la misma zona de NASA. No las compares entre sí; su pronóstico sí es distinto.
+- En ciudades junto a sierras (Monterrey, por ejemplo) la temperatura puede salir más baja que la real. Conviene comparar cada día contra lo normal de esa misma ciudad, no los grados absolutos entre ciudades.
 - `dias_anticipacion`: 0 = pronóstico para el mismo día, 1 = para mañana, etc.
 - Una celda vacía significa sin dato, no cero.
 

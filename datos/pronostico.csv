@@ -239,3 +239,123 @@ fecha_consulta,fecha_pronosticada,dias_anticipacion,id_ciudad,ciudad,estado,temp
 2027-01-01,2027-01-02,1,XAL,Xalapa,Veracruz,22.3,8.5,0,0.0,Poco nuboso
 2027-01-01,2027-01-03,2,XAL,Xalapa,Veracruz,25.0,9.9,0,0.0,Poco nuboso
 2027-01-01,2027-01-04,3,XAL,Xalapa,Veracruz,22.9,10.5,0,0.0,Despejado
+2027-01-02,2027-01-02,0,ACA,Acapulco,Guerrero,29.8,20.5,0,0.0,Cielo nublado
+2027-01-02,2027-01-03,1,ACA,Acapulco,Guerrero,29.3,20.0,0,0.0,Medio nublado
+2027-01-02,2027-01-04,2,ACA,Acapulco,Guerrero,28.9,19.5,0,0.0,Despejado
+2027-01-02,2027-01-05,3,ACA,Acapulco,Guerrero,29.1,19.3,0,0.0,Despejado
+2027-01-02,2027-01-02,0,AGS,Aguascalientes,Aguascalientes,24.3,7.6,0,0.0,Despejado
+2027-01-02,2027-01-03,1,AGS,Aguascalientes,Aguascalientes,22.7,6.6,0,0.0,Despejado
+2027-01-02,2027-01-04,2,AGS,Aguascalientes,Aguascalientes,22.6,5.5,0,0.0,Poco nuboso
+2027-01-02,2027-01-05,3,AGS,Aguascalientes,Aguascalientes,21.7,6.8,0,0.0,Cielo nublado
+2027-01-02,2027-01-02,0,CDMX,Ciudad de México,Ciudad de México,23.6,9.2,0,0.0,Poco nuboso
+2027-01-02,2027-01-03,1,CDMX,Ciudad de México,Ciudad de México,22.6,8.7,0,0.0,Despejado
+2027-01-02,2027-01-04,2,CDMX,Ciudad de México,Ciudad de México,22.2,9.3,0,0.0,Despejado
+2027-01-02,2027-01-05,3,CDMX,Ciudad de México,Ciudad de México,21.7,9.3,0,0.0,Poco nuboso
+2027-01-02,2027-01-02,0,CHI,Chihuahua,Chihuahua,22.3,6.2,0,0.0,Despejado
+2027-01-02,2027-01-03,1,CHI,Chihuahua,Chihuahua,20.4,3.1,0,0.0,Despejado
+2027-01-02,2027-01-04,2,CHI,Chihuahua,Chihuahua,20.5,4.0,0,0.0,Despejado
+2027-01-02,2027-01-05,3,CHI,Chihuahua,Chihuahua,18.7,4.1,0,0.0,Despejado
+2027-01-02,2027-01-02,0,CUE,Cuernavaca,Morelos,24.2,9.2,0,0.0,Poco nuboso
+2027-01-02,2027-01-03,1,CUE,Cuernavaca,Morelos,23.4,8.6,0,0.0,Despejado
+2027-01-02,2027-01-04,2,CUE,Cuernavaca,Morelos,23.5,8.8,0,0.0,Despejado
+2027-01-02,2027-01-05,3,CUE,Cuernavaca,Morelos,23.7,8.8,0,0.0,Despejado
+2027-01-02,2027-01-02,0,CUL,Culiacán,Sinaloa,29.4,13.7,0,0.0,Despejado
+2027-01-02,2027-01-03,1,CUL,Culiacán,Sinaloa,30.4,12.1,0,0.0,Despejado
+2027-01-02,2027-01-04,2,CUL,Culiacán,Sinaloa,29.9,11.5,0,0.0,Poco nuboso
+2027-01-02,2027-01-05,3,CUL,Culiacán,Sinaloa,30.6,11.5,0,0.0,Poco nuboso
+2027-01-02,2027-01-02,0,CUN,Cancún,Quintana Roo,26.9,20.0,0,1.2,Medio nublado
+2027-01-02,2027-01-03,1,CUN,Cancún,Quintana Roo,28.0,20.1,0,0.2,Poco nuboso
+2027-01-02,2027-01-04,2,CUN,Cancún,Quintana Roo,26.9,20.9,50,4.1,Medio nublado
+2027-01-02,2027-01-05,3,CUN,Cancún,Quintana Roo,28.2,20.5,50,4.2,Poco nuboso
+2027-01-02,2027-01-02,0,DGO,Durango,Durango,22.0,3.2,0,0.0,Despejado
+2027-01-02,2027-01-03,1,DGO,Durango,Durango,22.0,2.9,0,0.0,Despejado
+2027-01-02,2027-01-04,2,DGO,Durango,Durango,21.2,3.4,0,0.0,Poco nuboso
+2027-01-02,2027-01-05,3,DGO,Durango,Durango,20.6,5.2,0,0.0,Cielo nublado
+2027-01-02,2027-01-02,0,GDL,Guadalajara,Jalisco,27.0,9.1,0,0.0,Despejado
+2027-01-02,2027-01-03,1,GDL,Guadalajara,Jalisco,26.5,7.9,0,0.0,Despejado
+2027-01-02,2027-01-04,2,GDL,Guadalajara,Jalisco,26.6,7.3,0,0.0,Poco nuboso
+2027-01-02,2027-01-05,3,GDL,Guadalajara,Jalisco,26.5,7.6,0,0.0,Cielo nublado
+2027-01-02,2027-01-02,0,HMO,Hermosillo,Sonora,21.4,11.2,0,8.0,Poco nuboso
+2027-01-02,2027-01-03,1,HMO,Hermosillo,Sonora,21.7,10.7,0,0.0,Despejado
+2027-01-02,2027-01-04,2,HMO,Hermosillo,Sonora,23.2,10.2,0,0.0,Despejado
+2027-01-02,2027-01-05,3,HMO,Hermosillo,Sonora,25.5,11.3,0,0.0,Despejado
+2027-01-02,2027-01-02,0,JUA,Ciudad Juárez,Chihuahua,16.6,3.5,0,2.0,Poco nuboso
+2027-01-02,2027-01-03,1,JUA,Ciudad Juárez,Chihuahua,13.2,3.1,0,0.0,Poco nuboso
+2027-01-02,2027-01-04,2,JUA,Ciudad Juárez,Chihuahua,15.4,3.2,0,0.0,Poco nuboso
+2027-01-02,2027-01-05,3,JUA,Ciudad Juárez,Chihuahua,14.7,5.3,0,0.0,Poco nuboso
+2027-01-02,2027-01-02,0,LEO,León,Guanajuato,24.9,8.2,0,0.0,Poco nuboso
+2027-01-02,2027-01-03,1,LEO,León,Guanajuato,24.2,7.2,0,0.0,Despejado
+2027-01-02,2027-01-04,2,LEO,León,Guanajuato,22.9,6.6,0,0.0,Medio nublado
+2027-01-02,2027-01-05,3,LEO,León,Guanajuato,22.6,7.2,0,0.0,Cielo nublado
+2027-01-02,2027-01-02,0,MID,Mérida,Yucatán,31.3,13.0,0,0.0,Despejado
+2027-01-02,2027-01-03,1,MID,Mérida,Yucatán,31.0,16.2,0,0.0,Medio nublado
+2027-01-02,2027-01-04,2,MID,Mérida,Yucatán,33.9,16.2,0,0.0,Despejado
+2027-01-02,2027-01-05,3,MID,Mérida,Yucatán,33.7,16.3,0,0.0,Poco nuboso
+2027-01-02,2027-01-02,0,MOR,Morelia,Michoacán,24.0,6.3,0,0.0,Poco nuboso
+2027-01-02,2027-01-03,1,MOR,Morelia,Michoacán,23.4,5.9,0,0.0,Despejado
+2027-01-02,2027-01-04,2,MOR,Morelia,Michoacán,23.1,5.6,0,0.0,Despejado
+2027-01-02,2027-01-05,3,MOR,Morelia,Michoacán,22.8,5.0,0,0.0,Medio nublado
+2027-01-02,2027-01-02,0,MTY,Monterrey,Nuevo León,25.3,11.9,0,0.0,Despejado
+2027-01-02,2027-01-03,1,MTY,Monterrey,Nuevo León,26.3,11.8,0,0.0,Despejado
+2027-01-02,2027-01-04,2,MTY,Monterrey,Nuevo León,24.8,11.7,0,0.0,Despejado
+2027-01-02,2027-01-05,3,MTY,Monterrey,Nuevo León,24.2,11.7,0,0.0,Despejado
+2027-01-02,2027-01-02,0,MXL,Mexicali,Baja California,20.2,9.6,0,0.3,Despejado
+2027-01-02,2027-01-03,1,MXL,Mexicali,Baja California,20.0,8.8,0,0.0,Medio nublado
+2027-01-02,2027-01-04,2,MXL,Mexicali,Baja California,22.0,10.2,0,0.1,Cielo nublado
+2027-01-02,2027-01-05,3,MXL,Mexicali,Baja California,21.4,11.0,0,0.0,Poco nuboso
+2027-01-02,2027-01-02,0,OAX,Oaxaca,Oaxaca,25.0,6.1,0,0.0,Medio nublado
+2027-01-02,2027-01-03,1,OAX,Oaxaca,Oaxaca,25.4,6.4,0,0.0,Poco nuboso
+2027-01-02,2027-01-04,2,OAX,Oaxaca,Oaxaca,24.8,7.5,0,0.1,Poco nuboso
+2027-01-02,2027-01-05,3,OAX,Oaxaca,Oaxaca,24.9,7.6,0,0.1,Poco nuboso
+2027-01-02,2027-01-02,0,PAC,Pachuca,Hidalgo,23.5,7.7,0,0.0,Despejado
+2027-01-02,2027-01-03,1,PAC,Pachuca,Hidalgo,22.1,7.1,0,0.0,Despejado
+2027-01-02,2027-01-04,2,PAC,Pachuca,Hidalgo,21.2,6.3,0,0.3,Despejado
+2027-01-02,2027-01-05,3,PAC,Pachuca,Hidalgo,20.9,6.6,0,0.3,Medio nublado
+2027-01-02,2027-01-02,0,PUE,Puebla,Puebla,22.6,7.6,0,0.0,Despejado
+2027-01-02,2027-01-03,1,PUE,Puebla,Puebla,20.9,7.1,0,0.0,Despejado
+2027-01-02,2027-01-04,2,PUE,Puebla,Puebla,21.5,7.8,0,0.0,Despejado
+2027-01-02,2027-01-05,3,PUE,Puebla,Puebla,22.1,8.0,0,0.0,Poco nuboso
+2027-01-02,2027-01-02,0,QRO,Querétaro,Querétaro,25.3,8.2,0,0.0,Despejado
+2027-01-02,2027-01-03,1,QRO,Querétaro,Querétaro,23.6,7.4,0,0.0,Despejado
+2027-01-02,2027-01-04,2,QRO,Querétaro,Querétaro,23.4,7.4,0,0.0,Poco nuboso
+2027-01-02,2027-01-05,3,QRO,Querétaro,Querétaro,23.2,7.8,0,0.0,Cielo nublado
+2027-01-02,2027-01-02,0,SAL,Saltillo,Coahuila,24.9,10.7,0,0.0,Despejado
+2027-01-02,2027-01-03,1,SAL,Saltillo,Coahuila,21.0,7.1,0,0.0,Despejado
+2027-01-02,2027-01-04,2,SAL,Saltillo,Coahuila,21.5,7.0,0,0.0,Despejado
+2027-01-02,2027-01-05,3,SAL,Saltillo,Coahuila,21.4,7.8,0,0.0,Poco nuboso
+2027-01-02,2027-01-02,0,SLP,San Luis Potosí,San Luis Potosí,25.3,9.0,0,0.0,Despejado
+2027-01-02,2027-01-03,1,SLP,San Luis Potosí,San Luis Potosí,23.3,7.6,0,0.0,Despejado
+2027-01-02,2027-01-04,2,SLP,San Luis Potosí,San Luis Potosí,23.0,6.7,0,0.0,Despejado
+2027-01-02,2027-01-05,3,SLP,San Luis Potosí,San Luis Potosí,21.4,7.5,0,0.0,Cielo nublado
+2027-01-02,2027-01-02,0,TAM,Tampico,Tamaulipas,25.8,18.3,0,0.7,Poco nuboso
+2027-01-02,2027-01-03,1,TAM,Tampico,Tamaulipas,26.5,17.9,0,0.1,Despejado
+2027-01-02,2027-01-04,2,TAM,Tampico,Tamaulipas,28.2,17.9,0,0.1,Poco nuboso
+2027-01-02,2027-01-05,3,TAM,Tampico,Tamaulipas,27.4,18.6,0,0.1,Cielo nublado
+2027-01-02,2027-01-02,0,TGZ,Tuxtla Gutiérrez,Chiapas,29.5,11.9,0,0.0,Poco nuboso
+2027-01-02,2027-01-03,1,TGZ,Tuxtla Gutiérrez,Chiapas,30.7,11.7,0,0.0,Poco nuboso
+2027-01-02,2027-01-04,2,TGZ,Tuxtla Gutiérrez,Chiapas,31.0,12.7,0,0.0,Poco nuboso
+2027-01-02,2027-01-05,3,TGZ,Tuxtla Gutiérrez,Chiapas,30.3,13.9,0,0.0,Poco nuboso
+2027-01-02,2027-01-02,0,TIJ,Tijuana,Baja California,17.3,11.4,75,9.9,Medio nublado
+2027-01-02,2027-01-03,1,TIJ,Tijuana,Baja California,17.2,12.0,0,1.4,Cielo nublado
+2027-01-02,2027-01-04,2,TIJ,Tijuana,Baja California,17.5,12.7,90,10.1,Cielo nublado
+2027-01-02,2027-01-05,3,TIJ,Tijuana,Baja California,20.2,12.2,90,0.0,Medio nublado
+2027-01-02,2027-01-02,0,TOL,Toluca,Estado de México,19.8,2.6,0,0.0,Poco nuboso
+2027-01-02,2027-01-03,1,TOL,Toluca,Estado de México,18.7,2.1,0,0.0,Despejado
+2027-01-02,2027-01-04,2,TOL,Toluca,Estado de México,18.6,2.2,0,0.0,Despejado
+2027-01-02,2027-01-05,3,TOL,Toluca,Estado de México,18.3,1.8,0,0.0,Poco nuboso
+2027-01-02,2027-01-02,0,TRC,Torreón,Coahuila,29.8,8.8,0,0.0,Despejado
+2027-01-02,2027-01-03,1,TRC,Torreón,Coahuila,23.9,7.9,0,0.0,Despejado
+2027-01-02,2027-01-04,2,TRC,Torreón,Coahuila,25.5,7.7,0,0.0,Despejado
+2027-01-02,2027-01-05,3,TRC,Torreón,Coahuila,25.3,8.0,0,0.0,Despejado
+2027-01-02,2027-01-02,0,VER,Veracruz,Veracruz,26.0,16.2,0,0.0,Poco nuboso
+2027-01-02,2027-01-03,1,VER,Veracruz,Veracruz,26.0,15.9,0,0.0,Despejado
+2027-01-02,2027-01-04,2,VER,Veracruz,Veracruz,26.4,18.0,0,0.0,Despejado
+2027-01-02,2027-01-05,3,VER,Veracruz,Veracruz,26.4,18.1,0,0.0,Despejado
+2027-01-02,2027-01-02,0,VSA,Villahermosa,Tabasco,26.8,13.3,0,0.0,Poco nuboso
+2027-01-02,2027-01-03,1,VSA,Villahermosa,Tabasco,28.2,13.8,0,0.0,Despejado
+2027-01-02,2027-01-04,2,VSA,Villahermosa,Tabasco,29.0,15.9,0,0.1,Despejado
+2027-01-02,2027-01-05,3,VSA,Villahermosa,Tabasco,29.1,17.4,0,0.7,Poco nuboso
+2027-01-02,2027-01-02,0,XAL,Xalapa,Veracruz,21.8,8.0,0,0.0,Poco nuboso
+2027-01-02,2027-01-03,1,XAL,Xalapa,Veracruz,24.7,9.2,0,0.0,Despejado
+2027-01-02,2027-01-04,2,XAL,Xalapa,Veracruz,22.4,10.1,0,0.3,Despejado
+2027-01-02,2027-01-05,3,XAL,Xalapa,Veracruz,22.5,10.1,0,0.3,Poco nuboso
